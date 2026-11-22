@@ -2359,11 +2359,11 @@
     "text": "DEFINIÇÃO MATEMÁTICA\n\n\nConsidere o tempo de ocorrÊncia do evento \\(t_i\\).\nPara a covariável \\(X_k\\), o resíduo de Schoenfeld é definido por\n\n\\[\nr_{ik}\n=\nx_{ik}\n-\n\\frac{\n\\sum_{j \\in R(t_i)}\nx_{jk}\\exp(\\mathbf{x}_j'\\boldsymbol{\\beta})\n}{\n\\sum_{j \\in R(t_i)}\n\\exp(\\mathbf{x}_j'\\boldsymbol{\\beta})\n}\n\\]\nem que:\n\n\\(x_{ik}\\) é o valor observado da covariável para o indivíduo que falhou;\n\\(R(t_i)\\) é o conjunto de indivíduos sob risco em \\(t_i\\);\no segundo termo corresponde ao valor esperado da covariável no conjunto de risco."
   },
   {
-    "objectID": "Aula10.html#resíduos-de-schoenfeld-escalonados",
-    "href": "Aula10.html#resíduos-de-schoenfeld-escalonados",
+    "objectID": "Aula10.html#hipótese-de-riscos-proporcionais",
+    "href": "Aula10.html#hipótese-de-riscos-proporcionais",
     "title": "ANÁLISE DE SOBREVIVÊNCIA E CONFIABILIDADE",
-    "section": "RESÍDUOS DE SCHOENFELD ESCALONADOS",
-    "text": "RESÍDUOS DE SCHOENFELD ESCALONADOS\n\n\nOs resíduos de Schoenfeld originalmente definidos possuem interpretação local em cada tempo de falha.\nPara avaliar a hipótese de riscos proporcionais, utiliza-se uma versão transformada desses resíduos, denominada resíduos de Schoenfeld escalonados.\nEssa transformação incorpora a variabilidade dos coeficientes estimados no modelo.\nO objetivo é obter uma quantidade diretamente relacionada à possível evolução temporal do efeito das covariáveis.\nSob a hipótese de riscos proporcionais, espera-se que o efeito de uma covariável permaneça constante ao longo do tempo:\n\n\\[\n\\beta_k(t)=\\beta_k\n\\]"
+    "section": "HIPÓTESE DE RISCOS PROPORCIONAIS",
+    "text": "HIPÓTESE DE RISCOS PROPORCIONAIS\n\n\nSe a hipótese de riscos proporcionais for válida, o efeito da covariável deve permanecer constante durante todo o período de observação.\nNesse caso:\n\n\\[\n\\beta_k(t)=\\beta_k\n\\]\n\nConsequentemente, não deve existir tendência sistemática nos resíduos ao longo do tempo.\nA curva suavizada deve apresentar comportamento aproximadamente horizontal."
   },
   {
     "objectID": "Aula10.html#interpretação-gráfica",
@@ -2373,18 +2373,11 @@
     "text": "INTERPRETAÇÃO GRÁFICA\n\n\nO gráfico é construído em função do tempo.\nOs pontos representam os resíduos de Schoenfeld escalonados.\nUma curva suavizada é utilizada para resumir o comportamento médio desses resíduos ao longo do acompanhamento.\nA análise concentra-se na forma da curva e não nos valores individuais dos pontos.\nA principal questão é verificar se existe evidência de que o efeito da covariável esteja se modificando ao longo do tempo."
   },
   {
-    "objectID": "Aula10.html#hipótese-de-riscos-proporcionais",
-    "href": "Aula10.html#hipótese-de-riscos-proporcionais",
-    "title": "ANÁLISE DE SOBREVIVÊNCIA E CONFIABILIDADE",
-    "section": "HIPÓTESE DE RISCOS PROPORCIONAIS",
-    "text": "HIPÓTESE DE RISCOS PROPORCIONAIS\n\n\nSe a hipótese de riscos proporcionais for válida, o efeito da covariável deve permanecer constante durante todo o período de observação.\nNesse caso:\n\n\\[\n\\beta_k(t)=\\beta_k\n\\]\n\nConsequentemente, não deve existir tendência sistemática nos resíduos ao longo do tempo.\nA curva suavizada deve apresentar comportamento aproximadamente horizontal."
-  },
-  {
     "objectID": "Aula10.html#evidências-de-violação",
     "href": "Aula10.html#evidências-de-violação",
     "title": "ANÁLISE DE SOBREVIVÊNCIA E CONFIABILIDADE",
     "section": "EVIDÊNCIAS DE VIOLAÇÃO",
-    "text": "EVIDÊNCIAS DE VIOLAÇÃO\n\nA hipótese de riscos proporcionais pode ser questionada quando:  a curva suavizada apresenta tendência crescente; * a curva suavizada apresenta tendência decrescente; * existem padrões sistemáticos ao longo do tempo. * Essas situações sugerem que o efeito da covariável não permanece constante durante o acompanhamento."
+    "text": "EVIDÊNCIAS DE VIOLAÇÃO\n\n\nA hipótese de riscos proporcionais pode ser questionada quando:\n\na curva suavizada apresenta tendência crescente;\na curva suavizada apresenta tendência decrescente;\nexistem padrões sistemáticos ao longo do tempo.\n\nEssas situações sugerem que o efeito da covariável não permanece constante durante o acompanhamento."
   },
   {
     "objectID": "Aula10.html#exemplo",

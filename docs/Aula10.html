@@ -1433,33 +1433,6 @@ x_{jk}\exp(\mathbf{x}_j'\boldsymbol{\beta})
 </ul>
 </div>
 </section>
-<section id="resíduos-de-schoenfeld-escalonados" class="slide level2">
-<h2><strong>RESÍDUOS DE SCHOENFELD ESCALONADOS</strong></h2>
-<div class="box-blue">
-<ul>
-<li>Os resíduos de Schoenfeld originalmente definidos possuem interpretação local em cada tempo de falha.</li>
-<li>Para avaliar a hipótese de riscos proporcionais, utiliza-se uma versão transformada desses resíduos, denominada <strong>resíduos de Schoenfeld escalonados</strong>.</li>
-<li>Essa transformação incorpora a variabilidade dos coeficientes estimados no modelo.</li>
-<li>O objetivo é obter uma quantidade diretamente relacionada à possível evolução temporal do efeito das covariáveis.</li>
-<li>Sob a hipótese de riscos proporcionais, espera-se que o efeito de uma covariável permaneça constante ao longo do tempo:</li>
-</ul>
-<p><span class="math display">\[
-\beta_k(t)=\beta_k
-\]</span></p>
-</div>
-</section>
-<section id="interpretação-gráfica" class="slide level2">
-<h2><strong>INTERPRETAÇÃO GRÁFICA</strong></h2>
-<div class="box-blue">
-<ul>
-<li>O gráfico é construído em função do tempo.</li>
-<li>Os pontos representam os resíduos de Schoenfeld escalonados.</li>
-<li>Uma curva suavizada é utilizada para resumir o comportamento médio desses resíduos ao longo do acompanhamento.</li>
-<li>A análise concentra-se na forma da curva e não nos valores individuais dos pontos.</li>
-<li>A principal questão é verificar se existe evidência de que o efeito da covariável esteja se modificando ao longo do tempo.</li>
-</ul>
-</div>
-</section>
 <section id="hipótese-de-riscos-proporcionais" class="slide level2">
 <h2><strong>HIPÓTESE DE RISCOS PROPORCIONAIS</strong></h2>
 <div class="box-blue">
@@ -1476,10 +1449,30 @@ x_{jk}\exp(\mathbf{x}_j'\boldsymbol{\beta})
 </ul>
 </div>
 </section>
+<section id="interpretação-gráfica" class="slide level2">
+<h2><strong>INTERPRETAÇÃO GRÁFICA</strong></h2>
+<div class="box-blue">
+<ul>
+<li>O gráfico é construído em função do tempo.</li>
+<li>Os pontos representam os resíduos de Schoenfeld escalonados.</li>
+<li>Uma curva suavizada é utilizada para resumir o comportamento médio desses resíduos ao longo do acompanhamento.</li>
+<li>A análise concentra-se na forma da curva e não nos valores individuais dos pontos.</li>
+<li>A principal questão é verificar se existe evidência de que o efeito da covariável esteja se modificando ao longo do tempo.</li>
+</ul>
+</div>
+</section>
 <section id="evidências-de-violação" class="slide level2">
 <h2><strong>EVIDÊNCIAS DE VIOLAÇÃO</strong></h2>
 <div class="box-blue">
-<p><em>A hipótese de riscos proporcionais pode ser questionada quando: </em> a curva suavizada apresenta tendência crescente; * a curva suavizada apresenta tendência decrescente; * existem padrões sistemáticos ao longo do tempo. * Essas situações sugerem que o efeito da covariável não permanece constante durante o acompanhamento.</p>
+<ul>
+<li>A hipótese de riscos proporcionais pode ser questionada quando:
+<ul>
+<li>a curva suavizada apresenta tendência crescente;</li>
+<li>a curva suavizada apresenta tendência decrescente;</li>
+<li>existem padrões sistemáticos ao longo do tempo.</li>
+</ul></li>
+<li>Essas situações sugerem que o efeito da covariável não permanece constante durante o acompanhamento.</li>
+</ul>
 </div>
 </section>
 <section id="exemplo" class="slide level2">
